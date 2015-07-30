@@ -1,1 +1,1 @@
-Once you know, you Erlang
+Once you know, you Erlang.
