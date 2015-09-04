@@ -10,3 +10,4 @@
 * [第三章，真正的起步](https://github.com/seamanhzhang/Erlang/wiki/%E7%AC%AC%E4%B8%89%E7%AB%A0%EF%BC%8C%E7%9C%9F%E6%AD%A3%E7%9A%84%E8%B5%B7%E6%AD%A5)
 * [第四章，模块](https://github.com/seamanhzhang/Erlang/wiki/%E7%AC%AC%E5%9B%9B%E7%AB%A0%EF%BC%8C%E6%A8%A1%E5%9D%97)
 * [第五章，函数](https://github.com/seamanhzhang/Erlang/wiki/%E7%AC%AC%E4%BA%94%E7%AB%A0%EF%BC%8C%E5%87%BD%E6%95%B0)
+*[第六章，类型](https://github.com/seamanhzhang/Erlang/wiki/%E7%AC%AC%E5%85%AD%E7%AB%A0%EF%BC%8C%E7%B1%BB%E5%9E%8B)
